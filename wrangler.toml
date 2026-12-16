@@ -1,0 +1,8 @@
+# Supports Workers Builds with the repository root as its root directory.
+# For builds rooted at landing/, see landing/wrangler.toml.
+name = "typecount"
+compatibility_date = "2025-11-28"
+
+[assets]
+directory = "./landing"
+not_found_handling = "404-page"

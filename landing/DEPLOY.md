@@ -1,5 +1,24 @@
 # Deploying the TypeCount landing page to Cloudflare
 
+Official site: **https://typecount.kanar.ir/**
+
+### Recommended Workers Builds settings (repository root)
+
+- Root directory: leave empty (repository root).
+- Build command: `npm ci && npm run version:assets`
+- Deploy command: `npm run deploy`
+- Production branch: `main`
+
+The root `wrangler.toml` publishes only `landing/`. Wrangler is pinned in
+`package.json` and `package-lock.json` for reproducible builds. Test the
+configuration without credentials using `npx wrangler deploy --dry-run`.
+The compatibility date is deliberately a past date supported by the runtime.
+
+If keeping the existing `landing` root setting instead, use build command
+`cd .. && npm ci && npm run version:assets` and deploy command
+`cd .. && npm run deploy`. Alternatively, `npx wrangler deploy` from `landing/`
+still uses the local `landing/wrangler.toml`. Both configurations are assets-only.
+
 ## Caching — why a normal refresh must show the newest version
 
 Two independent mechanisms guarantee this. Either one alone would be enough;
@@ -128,7 +147,7 @@ static assets** (not a Pages site), which needs the `[assets]` block now in
 
 ```toml
 name = "typecount"
-compatibility_date = "2026-11-28"
+compatibility_date = "2025-11-28"
 
 [assets]
 directory = "."

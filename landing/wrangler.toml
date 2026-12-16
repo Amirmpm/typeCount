@@ -4,7 +4,7 @@
 #
 # The site is 100% static: no build step, no bundler, no dependencies.
 name = "typecount"
-compatibility_date = "2026-11-28"
+compatibility_date = "2025-11-28"
 
 [assets]
 directory = "."

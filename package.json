@@ -7,8 +7,12 @@
   "scripts": {
     "version:assets": "node scripts/assets-version.mjs",
     "version:check": "node scripts/assets-version.mjs --check",
-    "deploy": "node scripts/assets-version.mjs && wrangler deploy --cwd landing",
+    "deploy": "node scripts/assets-version.mjs && wrangler deploy",
     "deploy:pages": "node scripts/assets-version.mjs && wrangler pages deploy landing --project-name typecount",
-    "preview": "node scripts/assets-version.mjs && wrangler dev --cwd landing"
+    "preview": "node scripts/assets-version.mjs && wrangler dev",
+    "test": "node tests/test_ui.cjs && npm run version:check"
+  },
+  "devDependencies": {
+    "wrangler": "4.173.1"
   }
 }

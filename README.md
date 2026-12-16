@@ -1,5 +1,7 @@
 # TypeCount
 
+🌐 **Official website:** [typecount.kanar.ir](https://typecount.kanar.ir/)
+
 **TypeCount** is a privacy-first, offline cross-platform desktop application (**Windows**, **macOS**, and **Linux**) for tracking keyboard and mouse activity, typing speed, ergonomic wellness, shortcuts, and per-application breakdowns — built with native OS input capture (`WM_INPUT`, `CGEventTap`, `XInput2` / `evdev`), native WebView hosts (`Edge WebView2`, `WKWebView`, `WebKit2GTK`), and local SQLite storage.
 
 ## Download ([v1.2.0](https://github.com/Amirmpm/typeCount/releases/tag/v1.2.0))
