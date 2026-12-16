@@ -9,3 +9,7 @@ compatibility_date = "2025-11-28"
 [assets]
 directory = "."
 not_found_handling = "404-page"
+
+# Required by Workers Builds when deploying pull-request previews.
+# Assets and compatibility settings remain at the top level.
+[previews]

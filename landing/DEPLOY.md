@@ -2,6 +2,18 @@
 
 Official site: **https://typecount.kanar.ir/**
 
+### Pull-request previews
+
+Workers Builds runs `npx wrangler preview` for pull requests. This command
+requires a `[previews]` block, even for an assets-only site. Both Wrangler
+configuration files include an empty block; assets and compatibility settings
+remain at the top level. Keep the preview command as `npx wrangler preview`
+and the production deploy command as `npm run deploy`.
+
+`wrangler deploy --dry-run` validates production packaging only; it does not
+validate the preview command. A live preview deployment also needs Cloudflare
+authentication and must be verified in Workers Builds.
+
 ### Recommended Workers Builds settings (repository root)
 
 - Root directory: leave empty (repository root).
