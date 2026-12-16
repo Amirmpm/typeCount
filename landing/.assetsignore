@@ -3,5 +3,5 @@ wrangler.toml
 DEPLOY.md
 _headers
 .assetsignore
-.wrangler/
+.wrangler/**
 .dev.vars

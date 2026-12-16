@@ -37,6 +37,12 @@ jobs:
           ./tests/bin/test_core
       - name: Run UI, Jalali & i18n tests
         run: node tests/test_ui.cjs
+      - name: Validate landing deployment
+        run: |
+          npm ci
+          npm run version:check
+          npx wrangler deploy --dry-run
+          npx wrangler deploy --cwd landing --dry-run
       - name: Cross-compile Windows x64 portable & setup via Zig
         run: |
           python3 -m pip install --quiet ziglang
